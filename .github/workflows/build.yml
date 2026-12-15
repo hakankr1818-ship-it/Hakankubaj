@@ -16,7 +16,7 @@ jobs:
         run: |
           mkdir -p www && cp *.html www/index.html
           npm init -y
-          npm install @capacitor/core @capacitor/cli @capacitor/android @capacitor/filesystem
+          npm install --save-exact @capacitor/core@7.6.11 @capacitor/cli@7.6.11 @capacitor/android@7.6.11 @capacitor/filesystem@7.1.9
           npx cap init "Nokta Kubaj" com.nokta.kubaj --web-dir www
           npx cap add android
           npx cap sync android
